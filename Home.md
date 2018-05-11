@@ -1,0 +1,5 @@
+# What is this and why is it here?
+
+This is preservation effort to save the source code of the old Symbian OS OPL programming language tooling here: <http://opl-dev.sf.net/>. The original code was hosted at sourceforge and sadly the tooling to access the code has nearly all bitrot into unusability, so I flattened the original CVS repository into a single git commit and uploaded it here. Unfortunately, most of the original authors either have email addresses that have been truncated into oblivion or are unreachable nowadays, so I did the only thing I could and brought the code to github.
+
+I (June Tate-Gans / jtgans) claim no ownership of the code here -- I've simply uploaded it to make it more accessible. As a result, I've put the project into a (nearly empty) "opl-dev" team in case others wish to retain ownership.
